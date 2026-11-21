@@ -1,0 +1,29 @@
+# Datos y secretos
+.env
+.env.*
+appsettings.*.json
+secrets.json
+*.db
+*.db-shm
+*.db-wal
+data/
+backups/
+keys/
+
+# Compilados y publicaciones
+bin/
+obj/
+publish/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.sha256
+
+# IDE / sistema
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
