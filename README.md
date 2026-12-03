@@ -104,4 +104,4 @@ En desarrollo activo, con entregas versionadas, pruebas automáticas de regresi�
 
 ## Contacto
 
-¿Tenés una ferretería o un corralón y querés probar Vertice durante una semana? Escribime por mensaje privado en **Workana**.
+¿Tenés una ferretería o un corralón y querés probar Vertice durante una semana? Escribime a **[ramirocamelinoe@gmail.com](mailto:ramirocamelinoe@gmail.com)**.
