@@ -51,7 +51,7 @@ La edición de escritorio para Windows funciona **sin internet** y guarda los da
 - **Una PC o varias:** una computadora es la **PC principal** (guarda los datos) y las demás son **terminales** que trabajan sobre los mismos datos por la red del local. La conexión entre ellas va cifrada y sólo acepta equipos de la red interna.
 - **Instalación simple:** un instalador para Windows 10 u 11 que incluye todo lo necesario.
 - **Respaldos** diarios en un pendrive o disco externo.
-- **Licencia de uso:** prueba de 7 días, abono mensual o pago único con mantenimiento. Si la licencia vence, los datos nunca se bloquean: se pueden consultar, exportar y respaldar.
+- **Licencia de uso:** prueba de 7 días, abono mensual o pago único. Todas las versiones nuevas están incluidas, sin costo adicional. Si la licencia vence, los datos nunca se bloquean: se pueden consultar, exportar y respaldar.
 - **Actualizaciones** verificadas antes de instalarse.
 
 ## Capturas
